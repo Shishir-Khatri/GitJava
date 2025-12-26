@@ -1,5 +1,7 @@
 package tutorial7;
 
 public class Utils {
-
+	public static void main(String [] Args) {
+		System.out.println("hello from utils.");
+	}
 }
